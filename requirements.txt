@@ -1,0 +1,11 @@
+pymupdf
+pdfplumber
+pypdf
+pillow
+pytesseract
+sentence-transformers
+chromadb
+openai
+python-dotenv
+requests
+tqdm
